@@ -1,37 +1,78 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LINKS</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Russell Adjetey sowah">
+<title>LinkHub-Developed by Russell Adjetey sowah</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#0b1020;color:white}
+header{padding:25px 8%;background:#11182b;border-bottom:1px solid #26324b}
+.logo{font-size:28px;font-weight:bold;color:#9b8cff}
+.logo span{color:white}
+.hero{text-align:center;padding:65px 20px;background:radial-gradient(circle at top,#30245c,#0b1020 70%)}
+.hero h1{font-size:clamp(32px,6vw,55px);margin-bottom:15px}
+.hero h1 span{color:#a18aff}
+.hero p{color:#b4bad0;margin-bottom:25px}
+.search{max-width:550px;margin:auto}
+.search input{width:100%;padding:16px 22px;border-radius:30px;border:1px solid #555080;background:#171d32;color:white;font-size:16px;outline:none}
+.categories{padding:20px 8%}
+.section{margin:35px 0}
+.section h2{font-size:23px;margin-bottom:20px}
+.section h2 span{color:#a18aff}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#151d31;border:1px solid #293650;border-radius:15px;padding:22px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#9983ff;box-shadow:0 8px 25px #0005}
+.icon{font-size:32px;margin-bottom:12px}
+.card h3{margin-bottom:8px}
+.card p{color:#aab3c9;font-size:13px;line-height:1.6;min-height:42px}
+.card a{display:inline-block;margin-top:17px;color:#a995ff;text-decoration:none;font-weight:bold}
+.card a:hover{color:white}
+footer{text-align:center;padding:30px;color:#8892aa;border-top:1px solid #26324b;margin-top:50px}
+.hidden{display:none}
+@media(max-width:600px){.categories{padding:15px 5%}.hero{padding-top:50px}}
+</style>
 </head>
 <body>
-<style>
-.purpose{
-    color: green;
-    font-style: italic;
-}
+<header>
+<div class="logo">Link<span>Hub.</span></div>
+</header>
+<section class="hero">
+<h1>Discover the <span>Internet.</span></h1>
+<p>One place. Hundreds of useful websites. Endless possibilities.</p>
+<div class="search">
+<input type="text" id="search" placeholder="Search websites..." onkeyup="searchWebsites()">
+</div>
+</section>
+<main class="categories">
+<section class="section">
+<h2>📚 <span>Education</span></h2>
+<div class="cards">
+<div class="card"><div class="icon">🎓</div><h3>Khan Academy</h3><p>Learn mathematics, science and other subjects.</p><a href="https://www.khanacademy.org/" target="_blank">Visit Website →</a></div>
+<div class="card"><div class="icon">📖</div><h3>Google Scholar</h3><p>Find academic articles and research papers.</p><a href="https://scholar.google.com/" target="_blank">Visit Website →</a></div>
+<div class="card"><div class="icon">🧠</div><h3>Quizlet</h3><p>Study using flashcards and quizzes.</p><a href="https://quizlet.com/" target="_blank">Visit Website →</a></div>
+<div class="card"><div class="icon">🌍</div><h3>Coursera</h3><p>Explore online courses from universities.</p><a href="https://www.coursera.org/" target="_blank">Visit Website →</a></div>
+<div class="card"><div class="icon">🔬</div><h3>PhET Simulations</h3><p>Interactive science and mathematics simulations.</p><a href="https://phet.colorado.edu/" target="_blank">Visit Website →</a></div>
+<div class="card"><div class="icon">📐</div><h3>Wolfram Alpha</h3><p>Solve mathematical problems and calculations.</p><a href="https://www.wolframalpha.com/" target="_blank">Visit Website →</a></div>
+<div class="card"><div class="icon">📚</div><h3>Wikipedia</h3><p>Explore information on thousands of topics.</p><a href="https://www.wikipedia.org/" target="_blank">Visit Website →</a></div>
+</div>
+</section>
+<section class="section">
+<h2>🎬 <span>Entertainment</span></h2>
+<div class="cards">
+<div class="card"><div class="icon">▶️</div><h3>YouTube</h3><p>Watch videos, tutorials and entertainment.</p><a href="https://www.youtube.com/" target="_blank">Visit Website →</a></div>
+<div class="card"><div class="icon">🎌</div><h3>Crunchyroll</h3><p>Discover anime series and movies.</p><a href="https://www.crunchyroll.com/" target="_blank">Visit Website →</a></div>
+<div class="card"><div class="icon">🎵</div><h3>Spotify</h3><p>Listen to music and podcasts.</p><a href="https://open.spotify.com/" target="_blank">Visit Website →</a></div>
+<div class="card"><div class="icon">🎮</div><h3>CrazyGames</h3><p>Play browser games online.</p><a href="https://www.crazygames.com/" target="_blank">Visit Website →</a></div>
+<div class="card"><div class="icon">🎬</div><h3>IMDb</h3><p>Explore movies, actors and TV shows.</p><a href="https://www.imdb.com/" target="_blank">Visit Website →</a></div>
+</div>
+</section>
+<section class="section">
+<h2>🤖 <span>Technology & AI</span></h2>
+<div class="cards">
+<div class="card"><div class="icon">🤖</div><h3>ChatGPT</h3><p>Ask questions and explore ideas with AI.</p><a href="https://chatgpt.com/" target="_blank">Visit Website →</a></div>
+<div class="card"><div class="icon">✨</div><h3>Google Gemini</h3><p>Explore Google's AI ass
 
-.welcome{
-    color: blue;
-    font-size: 40px;
-    
-}
-</style>
-
-
-
-   <p class="welcome">WELCOME TO THIS WEBSITE</
-    <p></p>
-    <p class="purpose">This website was created to help users , find links to helpful websites easily</p>
-    <tag><h1>Category 1</h1></tag>
-    <p></p>
-    
-    <p class="first">1.This first site sends you to the government Learner material for SHS students</p>
-    <a href="jw.org">Learner materials</a>
-    <p></p>
-
-    <p class="second">2.This site is the best site of learning different or foreign languages </p>
-    <a href="duolingo.com">Duolingo</a>
-</body>
-</html>
+<p>This website was Developed by <strong style="color: #a995ff;">Russell Adjetey Sowah</strong></p>
